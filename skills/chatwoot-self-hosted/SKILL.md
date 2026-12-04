@@ -13,6 +13,14 @@ Deploy and maintain Chatwoot on your own infrastructure.
 - Minimum: 2 CPU, 4GB RAM
 - Domain with SSL (Caddy/Let's Encrypt)
 - PostgreSQL + Redis (bundled or external)
+- **v4.20.0+ runtime requirements:** **Rails 8.0.5.2**, **Node.js 24.22.1**, and **`libvips >= 8.13`** installed on all web and worker hosts
+
+## Critical Upgrade Notes (v4.19.0 – v4.20.0)
+
+- **Captain V1 → V2 migration (v4.19.0):** Captain V1 was removed in v4.19.0. Migrate any Captain V1 setup to V2 before upgrading; see [Captain V1 Sunset Guide](https://github.com/chatwoot/chatwoot/blob/v4.19.0/docs/captain_v1_sunset.md).
+- **Messenger webhook secret (v4.20.0):** `FB_APP_SECRET` is mandatory for Facebook Messenger inboxes; empty secrets cause webhook rejection.
+- **Image processing (`libvips >= 8.13`, v4.20.0):** Required on every web and worker host for attachment processing.
+- **Super Admin (v4.19.0):** Redesigned Super Admin console includes built-in user and email delivery diagnostics.
 
 ## Quick Deploy (Docker)
 
@@ -51,7 +59,7 @@ See `references/self-hosted/self-hosted-deployment-docker.md`.
 |-------|-------|
 | Environment variables | `references/self-hosted/self-hosted-configuration-environment-variables.md` |
 | MFA Setup | `references/self-hosted/self-hosted-configuration-multi-factor-authentication.md` |
-| SSL Certificate | `articles/help-center/generate-ssl-certificate.md` |
+| SSL Certificate | `articles/help-center/1677855950-generate-ssl-certificate.md` |
 
 ## Integrations Setup
 
@@ -79,6 +87,6 @@ See `references/self-hosted/self-hosted-deployment-docker.md`.
 ## Enterprise Edition
 
 Purchase license at chatwoot.com/pricing:
-`articles/how-to/purchasing-a-paid-self_hosted-chatwoot-license-a-step_by_step-guide.md`
-`articles/other-topics/enterprise-edition.md`
+`articles/how-to/1750735898-purchasing-a-paid-self_hosted-chatwoot-license-a-step_by_step-guide.md`
+`articles/other-topics/1677776492-enterprise-edition.md`
 `references/self-hosted/self-hosted-enterprise-edition.md`

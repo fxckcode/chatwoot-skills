@@ -13,70 +13,76 @@ Set up and configure a Chatwoot workspace for production use.
 2. Confirm email and set workspace name
 3. Complete or skip onboarding wizard
 
-See `articles/setup-account/create-your-chatwoot-account.md`.
+See `articles/setup-account/1677242820-create-your-chatwoot-account.md`.
 
 ## Profile & General Settings
 
 | Setting | Article |
 |---------|---------|
-| Personal profile | `articles/setup-account/customizing-your-personal-profile.md` |
-| General settings | `articles/setup-account/customizing-your-general-settings.md` |
-| Notifications | `articles/setup-account/setting-up-notifications.md` |
+| Personal profile | `articles/setup-account/1677477447-customizing-your-personal-profile.md` |
+| General settings | `articles/setup-account/1677480617-customizing-your-general-settings.md` |
+| Notifications | `articles/setup-account/1731478912-setting-up-notifications.md` |
 
 ## Agents
 
 Add agents via **Settings → Agent Management**:
+
 - Agents receive email invitations
 - Roles: **Agent** (default), **Administrator** (full access)
-- Granular roles available in v3.18+ (`articles/features-explained/manage-team-access-control-with-flexible-role_based-permissions.md`)
+- Granular roles available in v3.18+ (`articles/features-explained/1741923706-manage-team-access-control-with-flexible-role_based-permissions.md`)
 
-See `articles/setup-account/adding-agents.md`.
+See `articles/setup-account/1677482414-adding-agents.md`.
 
 ## Teams
 
 **Settings → Teams** → Create team, add agents:
+
 - Route conversations to specific teams
 - Filter by team in reports
 
-See `articles/setup-account/adding-teams.md`.
+See `articles/setup-account/1677492970-adding-teams.md`.
 
 ## Inboxes
 
 **Settings → Inboxes** → Add inbox:
+
 - Each inbox connects to a channel (WhatsApp, Email, Website, etc.)
 - Configure auto-assignment, collaborators, and business hours
 
-See `articles/setup-account/adding-inboxes.md`.
+See `articles/setup-account/1677492191-adding-inboxes.md`.
 
 ## Labels
 
 **Settings → Labels**:
+
 - Color-coded categories for conversations
 - Apply from conversation side panel
 - Display on sidebar for filtering
 
-See `articles/features-explained/how-to-add-labels.md`.
+See `articles/features-explained/1677496066-how-to-add-labels.md`.
 
 ## Custom Attributes
 
 Define custom fields for contacts and conversations:
+
 - Types: text, number, date, dropdown, checkbox
 - Use in automations, campaigns, and API
 
-See `articles/features-explained/how-to-create-and-use-custom-attributes.md`.
+See `articles/features-explained/1677502327-how-to-create-and-use-custom-attributes.md`.
 
-## SAML SSO
+## Security & Authentication (2FA & SAML SSO)
 
-Enterprise feature:
-- **Settings → Login & Authentication**
-- Supports Okta, Azure AD, Google Workspace
+- **Account-level mandatory 2FA (v4.19.0):** Enforce two-factor authentication across all users in the account from security settings.
+- **SAML SSO (Enterprise):** Configure under **Settings → Login & Authentication** (supports Okta, Azure AD, Google Workspace).
+- **SAML metadata URLs & auto certificate refresh (v4.20.0):** Point Chatwoot to an IdP metadata URL so SAML signing certificates refresh automatically without manual rotation.
 
-See `articles/advanced-features/setting-up-saml.md`.
+See `articles/advanced-features/1758635327-setting-up-saml.md`.
 
 ## Agent Capacity
 
 Limit concurrent conversations per agent:
+
 - **Settings → Agent Capacity**
 - Prevents overload
 
-See `articles/advanced-features/agent-capacity.md`.
+See `articles/advanced-features/1741998212-agent-capacity.md`.
